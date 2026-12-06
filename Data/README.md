@@ -1,4 +1,4 @@
-## Data Summary
+## Data Description
 
 The flight data comes from the Bureau of Transportation Statistics (BTS) Detailed Statistics Departures database, which provides historical departure data by origin airport and airline.
 The original data is organized by year and airline, with flights listed chronologically. It includes flight-identification fields, such as carrier code, flight number, and tail number, 
