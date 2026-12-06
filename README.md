@@ -21,6 +21,7 @@ Both documents should be referenced throughout the completion of the case study 
 * Data
   * IAD_2024_Combined.csv
   * IAD_2025_Combined.csv
+  * README.md
 * Scripts
   * 01_EDA&Cleaning.ipynb
   * 02_ARIMA_SARIMA.ipynb
